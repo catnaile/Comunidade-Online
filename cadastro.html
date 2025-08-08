@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PokeForum</title>
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
+    </style>
+    <link rel="shortcut icon" type="imagex/png" href="Logo3.png">
+</head>
+<body>
+    <header>
+        <div class="inner">
+            <div class="logo">
+                <div>
+                    <a href="index.html"><img src="Logo4.png" alt="Logo"></a>
+                </div>
+            </div>
+            <nav>
+                <li><span><a href="forum.html" class="link1">Fórum</a></span></li>
+                <li><span><a href="galeria.html" class="link1">Galeria</a></span></li>
+                <li><span><a href="cadastro.html" class="link1">Cadastro</a></span></li>
+                <li><span><a href="contato.html" class="link1">Contato</a></span></li>
+            </nav>
+        </div>
+    </header>
+
+    <main id="M2">
+        <div id="fieldset">
+          <form action="index.html">
+            <fieldset>
+
+            <h2 id="form">Cadastro</h2>
+
+                <label for="nome">Nome completo:*</label>
+                <input class="I1" type="text" name="nome" id="nome" maxlenght="20" required pattern="[aA-zZ\s]+$">
+                <br>
+
+                <label for="user">Usuário:*</label>
+                <input class="I1" type="text" name="user" id="user" maxlenght="20" required pattern="[aA-zZ\s]+$">
+                <br>
+
+                <label for="email">E-mail:*</label>
+                <input class="I1" type="email" name="email" id="email" required pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,4}$" >
+                <br>
+
+                <label for="pass">Senha:*</label>
+                <input class="I1" type="password" name="pass" id="pass" required>
+                <br>
+
+                
+
+                <div class="espaço"></div>
+
+                <div>
+                <label>Gênero:</label>
+                    <input type="radio" id="feminino" name="radio" value="feminino">
+                    <label for="feminino">Feminino</label>
+
+                    <input type="radio" id="masculino" name="radio" value="masculino">
+                    <label for="masculino">Masculino</label>
+
+                    <input type="radio" id="outro" name="radio" value="outro">
+                <label for="outro">Outro</label><br>
+                </div>
+
+                <div class="espaço"></div>
+                <div class="espaço"></div>
+
+            <h2 id="form">Interesses</h2>
+            
+                <p class="SemIndent">Esta seção é totalmente opcional. Escreva um pouco sobre seus interesses relacionados à pokémon para que a comunidade possa te conhecer melhor! (suas respostas serão vísiveis para todos e será possível alterá-las depois)</p>
+            
+                <div class="espaço"></div>
+                
+                <label for="fav">Pokémon(s) Favorito(s):</label>
+                <input class="I1" type="text" name="fav" id="fav" maxlenght="80" pattern="[aA-zZ\s]+$">
+                <br>
+
+                <label for="ingresso">Geração favorita:</label>
+                    <select id="ingresso" name="quantidade">
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                        <option value="6">6</option>
+                        <option value="7">7</option>
+                        <option value="8">8</option>
+                        <option value="9">9</option>
+                </select><br>
+
+                <div class="espaço"></div>
+
+                <label for="interesses">O que mais te interessa na franquia? (TCG, Jogos, Anime, etc)</label><br>
+                <textarea name="interesses" id="interesses" maxlength="500"></textarea>
+
+                <div class="espaço"></div>
+
+                <br>
+                <input type="checkbox" class="form-check-input" id="checkmate" required>
+                <label class="form-check-label" for="checkmate">Eu aceito todos os termos de uso.</label>
+                <br>
+
+                <div class="espaço"></div>
+
+                <div id="botoes">
+                  <button class="B2" type="submit">Enviar</button>
+                  <button class="B2" type="reset">Limpar</button>
+                </div>
+            </fieldset>
+          </form>
+        </div>
+
+
+    </main>
+
+    
+
+    <footer class="clear">
+        <div class="coluna" id="C1">
+            <img src="Logo4.png" alt="placeholder" id="logo_footer">
+            <div id="div1">
+                <ul class="fl">
+                    <li><a href="" class="link1">Discord</a></li>
+                    <li><a href="" class="link1">Instagram</a></li>
+                    <li><a href="" class="link1">Twitter</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="coluna">
+            <h3>Contato</h3>
+            <p class="SemIndent">Possui dúvidas ou reclamações? Fale conosco por <a class="link2" href="contato.html">aqui</a>!</p>
+        </div>
+    </footer>
+</body>
+</html>

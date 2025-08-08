@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PokeForum</title>
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
+    </style>
+    <link rel="shortcut icon" type="imagex/png" href="Logo3.png">
+</head>
+<body>
+    <header>
+        <div class="inner">
+            <div class="logo">
+                <div>
+                    <a href="index.html"><img src="Logo4.png" alt="Logo"></a>
+                </div>
+            </div>
+            <nav>
+                <li><span><a href="forum.html" class="link1">Fórum</a></span></li>
+                <li><span><a href="galeria.html" class="link1">Galeria</a></span></li>
+                <li><span><a href="cadastro.html" class="link1">Cadastro</a></span></li>
+                <li><span><a href="contato.html" class="link1">Contato</a></span></li>
+            </nav>
+        </div>
+    </header>
+
+    <main id="M2">
+        <div id="fieldset">
+          <form action="index.html">
+            <fieldset>
+
+              <h2 id="form">Entre em contato com nosso time</h2>
+
+              <p class="SemIndent">Precisa de ajuda ou quer reportar algo? Insira suas informações abaixo que nossos moderadores entraram em contado com você em breve.</p>
+
+                <div class="espaço"></div>
+
+                <label for="nome">Nome completo:*</label>
+                <input class="I1" type="text" name="nome" id="nome" maxlenght="20" required pattern="[aA-zZ\s]+$">
+                <br>
+
+                <label for="user">Usuário:*</label>
+                <input class="I1" type="text" name="user" id="user" maxlenght="20" required pattern="[aA-zZ\s]+$">
+                <br>
+
+                <label for="email">E-mail:*</label>
+                <input class="I1" type="email" name="email" id="email" required pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,4}$" >
+                <br>
+
+                <label for="assunto">Assunto:*</label>
+                <input class="I1" type="text" name="assunto" id="assunto" required pattern="[aA-zZ\s]+$" >
+                <br>
+
+                <div class="espaço"></div>
+
+                <label for="mensagem">Mensagem</label><br>
+                <textarea name="mensagem" id="mensagem" required></textarea>
+
+                <div class="espaço"></div>
+
+                <div id="botoes">
+                  <button class="B2" type="submit">Enviar</button>
+                  <button class="B2" type="reset">Limpar</button>
+                </div>
+            </fieldset>
+          </form>
+        </div>
+
+
+    </main>
+
+    
+
+    <footer class="clear">
+        <div class="coluna" id="C1">
+            <img src="Logo4.png" alt="placeholder" id="logo_footer">
+            <div id="div1">
+                <ul class="fl">
+                    <li><a href="" class="link1">Discord</a></li>
+                    <li><a href="" class="link1">Instagram</a></li>
+                    <li><a href="" class="link1">Twitter</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="coluna">
+            <h3>Contato</h3>
+            <p class="SemIndent">Possui dúvidas ou reclamações? Fale conosco por <a class="link2" href="contato.html">aqui</a>!</p>
+        </div>
+    </footer>
+</body>
+</html>
